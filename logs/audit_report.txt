@@ -1,0 +1,93 @@
+[2026-04-08 11:13:38] GRANTED | Serial: 6EB54565 | Device: Generic Flash Disk USB Device
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 11:17:38
+Status:    VIOLATION - BLOCKED
+Device:     USB  SanDisk 3.2Gen1 USB Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 11:22:29
+Status:    AUTHORIZED ACCESS
+Device:    Generic Flash Disk USB Device
+Serial:    6EB54565
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 11:30:38
+Status:    AUTHORIZED ACCESS
+Device:    Generic Flash Disk USB Device
+Serial:    6EB54565
+----------------------
+
+[2026-04-08 15:43:32] STATUS: ACCESS GRANTED | DEVICE: USB Mass Storage Device | SERIAL: 6EB54565
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 15:47:49
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    6EB54565
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 15:47:49
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    6EB54565
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 15:48:58
+Status:    VIOLATION - BLOCKED
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-08 15:48:58
+Status:    VIOLATION - BLOCKED
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:02:10
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:02:10
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:02:46
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:02:46
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:06:46
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
+
+--- SECURITY EVENT ---
+Timestamp: 2026-04-14 13:06:46
+Status:    AUTHORIZED ACCESS
+Device:    USB Mass Storage Device
+Serial:    03000302100424075438
+----------------------
